@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 مكتبة الطلاب</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: #121212;
+      color: #eee;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #4CAF50;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: #4CAF50;
+    }
+    .card p {
+      margin: 5px 0;
+      color: #bbb;
+    }
+    .card span {
+      display: block;
+      margin: 8px 0;
+      font-size: 14px;
+      color: #aaa;
+    }
+    .btn {
+      display: inline-block;
+      background: #4CAF50;
+      color: #fff;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #45a049;
+    }
+    .toggle-mode {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      background: #444;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    body.light {
+      background: #f8f8f8;
+      color: #333;
+    }
+    body.light .card {
+      background: #fff;
+      color: #333;
+    }
+    body.light h1 {
+      color: #2c7a2c;
+    }
+    body.light .btn {
+      background: #2c7a2c;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="toggle-mode" onclick="toggleMode()">🌙/☀️</button>
+  <h1>📚 مكتبة الطلاب</h1>
+
+  <div class="grid">
+    <div class="card">
+      <h2>📖 مقدمة إلى شبكات الكمبيوتر</h2>
+      <p>الوحدة الثالثة - تكنولوجيا المعلومات - الصف العاشر</p>
+      <span>PDF • 24.9 MB</span>
+      <a href="Hamzeh.pdf" download class="btn">⬇️ تحميل PDF</a>
+    </div>
+
+    <div class="card">
+      <h2>📖 الفيزياء الحديثة</h2>
+      <p>الوحدة الخامسة - الصف الحادي عشر العلمي</p>
+      <span>PDF • 18.2 MB</span>
+      <a href="files/physics.pdf" download class="btn">⬇️ تحميل PDF</a>
+    </div>
+
+    <div class="card">
+      <h2>📖 قواعد اللغة العربية</h2>
+      <p>الوحدة الثانية - الصف التاسع</p>
+      <span>PDF • 12.5 MB</span>
+      <a href="files/arabic.pdf" download class="btn">⬇️ تحميل PDF</a>
+    </div>
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("light");
+    }
+  </script>
+
+</body>
+</html>
